@@ -25,25 +25,44 @@ const projects = [
       "GitHub Actions",
     ],
     status: "Completed",
-    github: "https://github.com/Natnaels-Git/techhealth-migration",
+    repositories: [
+      {
+        label: "View GitHub Repository",
+        url: "https://github.com/Natnaels-Git/techhealth-migration",
+      },
+    ],
   },
   {
     number: "02",
-    title: "Cloud Engineer Portfolio",
-    category: "Next.js / AWS Amplify / CI/CD",
+    title: "Automated Cloud Portfolio Website",
+    category: "AWS Amplify / Infrastructure as Code / CI/CD",
     description:
-      "Developing a professional portfolio using Next.js and TypeScript, with AWS CDK infrastructure and automated deployment through AWS Amplify.",
+      "Designed and deployed a cloud-hosted portfolio website with independent application and infrastructure CI/CD pipelines, secure OIDC authentication, automated infrastructure testing, and AWS CDK provisioning.",
     technologies: [
-      "Next.js",
-      "TypeScript",
+      "AWS Amplify",
       "AWS CDK",
-      "Amplify",
-      "GitHub",
+      "TypeScript",
+      "Next.js",
+      "GitHub Actions",
+      "CloudFormation",
+      "IAM",
+      "OIDC",
+      "Secrets Manager",
+      "Jest",
     ],
-    status: "In Progress",
-    github: "",
+    status: "Completed",
+    repositories: [
+      {
+        label: "Infrastructure Repository",
+        url: "https://github.com/Natnaels-Git/portfolio-infrastructure",
+      },
+      {
+        label: "Application Repository",
+        url: "https://github.com/Natnaels-Git/Portfolio-app",
+      },
+    ],
   },
-];
+];;
 
 export default function Home() {
   return (
@@ -284,16 +303,19 @@ export default function Home() {
                   ))}
                 </div>
 
-                {project.number === "01" && (
+                {project.repositories.length > 0 && (
   <div className="project-links">
-    <a
-      href="https://github.com/Natnaels-Git/techhealth-migration"
-      target="_blank"
-      rel="noopener noreferrer"
-      className="repository-button"
-    >
-      View GitHub Repository ↗
-    </a>
+    {project.repositories.map((repository) => (
+      <a
+        key={repository.url}
+        href={repository.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="repository-button"
+      >
+        {repository.label} ↗
+      </a>
+    ))}
   </div>
 )}
               </article>

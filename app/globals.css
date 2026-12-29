@@ -725,6 +725,10 @@ section[id] { scroll-margin-top: 85px; }
 
 .project-links {
   margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
 }
 
 .project-links .repository-button {
