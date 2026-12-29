@@ -285,10 +285,17 @@ export default function Home() {
                 </div>
 
                 {project.number === "01" && (
-                  <div className="project-footer">
-                    <a href="https://github.com/Natnaels-Git/techhealth-migration" target="_blank" rel="noopener noreferrer">View repository ↗</a>
-                  </div>
-                )}
+  <div className="project-links">
+    <a
+      href="https://github.com/Natnaels-Git/techhealth-migration"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="repository-button"
+    >
+      View GitHub Repository ↗
+    </a>
+  </div>
+)}
               </article>
             ))}
           </div>

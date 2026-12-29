@@ -721,3 +721,26 @@ section[id] { scroll-margin-top: 85px; }
   align-items: center;
   gap: 15px;
 }
+/* Project repository button */
+
+.project-links {
+  margin-top: 16px;
+}
+
+.project-links .repository-button {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 8px 14px;
+  border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+  border-radius: 6px;
+  background: color-mix(in srgb, currentColor 8%, transparent);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.project-links .repository-button:hover {
+  background: color-mix(in srgb, currentColor 16%, transparent);
+  transform: translateY(-2px);
+}
